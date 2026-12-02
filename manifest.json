@@ -1,0 +1,9 @@
+{
+  "name": "Small Chat",
+  "short_name": "Small Chat",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f8",
+  "theme_color": "#7187d8",
+  "description": "Minimalist Liquid Glass messenger starter"
+}
